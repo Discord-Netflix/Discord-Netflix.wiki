@@ -1,0 +1,1 @@
+Note: if avatars are not supported they will simply not show up.
