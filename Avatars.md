@@ -8,3 +8,5 @@ These are the currently supported avatars with Rich Presence.
 - Disenchantment
 - Shera
 - Marvel Defenders
+- Stranger things
+- Outer banks
