@@ -10,3 +10,4 @@ These are the currently supported avatars with Rich Presence.
 - Marvel Defenders
 - Stranger things
 - Outer banks
+- Lupin
