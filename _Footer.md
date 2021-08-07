@@ -1,1 +1,1 @@
-Note: if avatars are not supported they will simply not show up.
+Discord-Netflix does not save any analytics and all the code we use is open-source including our serverside code.
