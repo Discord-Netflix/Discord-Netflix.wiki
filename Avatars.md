@@ -11,3 +11,4 @@ These are the currently supported avatars with Rich Presence.
 - Stranger things
 - Outer banks
 - Lupin
+- Shadow and bone
