@@ -1,7 +1,3 @@
-You may ask what is improved with this version of Discord-Netflix.
-
-Discord-Netflix has several improvements such as a build in ad blocker and blocks trackers, it also spoofs your user-agent so you stay anonymous on our service.
+Discord-Netflix has several ways to keep you private such as a build in ad blocker and tracker blocker, it also spoofs your user-agent so you stay anonymous whilst using Discord-Netflix.
 
 There will be more improvements in the future.
-
-Note: Ad blocker and tracker blocker are not implemented yet but is being worked on.
