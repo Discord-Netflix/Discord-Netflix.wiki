@@ -16,6 +16,10 @@ After that do the next write: ``npm i`` and wait it should now download all the 
 Now go to the ``dist`` folder, this is where all the files from the build are inside ``win-ia32-unpacked`` folder are all the files to run the program. Inside the ``nsis-web`` folder is the installer and the zipped project file.
 
 The only thing left now is getting a ECS signature this is free and pretty much straight forward, you need to to play media inside Discord-Netflix otherwise you will receive the cannot play media error code from Netflix. More about ECS signing is [here](https://github.com/castlabs/electron-releases/wiki/EVS) documented.
+
+A more simple description for using ECS is listed below since it's quite advanched and reading through the wiki takes a lot of time, simply run the command ``py -m castlabs_evs.vmp sign-pkg --persistent path-to-file-here``.
+
+
 # Linux
 Not supported yet :x:
 # Mac
