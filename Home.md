@@ -28,6 +28,8 @@ First download the electronuserland/builder Docker image with the following cons
 
 From the Electron project's root folder (such as C:\MyApp), type the following command-line command to run the container and map the Electron project's root folder to the /project virtual path: ``docker run --rm -ti -v C:\MyApp\:/project -w /project electronuserland/builder`` then From inside the container, type the following commands to upgrade the Electron project's Yarn packages, globally install the electron-builder package and build the Linux redistributable package: ``cd /project`` ``yarn upgrade`` ``yarn global add electron-builder`` ``npm run linbuild``.
 
+So far ECS is not required for the Linux version so you can skip that step unlike Windows.
+
 The appimage version of Discord-Netflix should pop up in the directory, if you run into issues join the [Discord](https://discord.gg/kbf8EjpxbU) server or open a issue.
 
 
