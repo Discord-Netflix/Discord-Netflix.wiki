@@ -22,7 +22,13 @@ A more simple description for using ECS is listed below since it's quite advanch
 
 
 # Linux
-As you may notice ``npm run linbuild`` does not work unfortunately service.electron.build has been down for a year and it doesn't seem that such issue will be fixed anytime soon so we will use (docker)[https://www.docker.com/get-started] to build a redistributable Linux package on a Windows 10/11 environment, first download the electronuserland/builder Docker image with the following console command: ``docker pull electronuserland/builder`` you can do this in CMD. From the Electron project's root folder (such as C:\MyApp), type the following command-line command to run the container and map the Electron project's root folder to the /project virtual path: ``docker run --rm -ti -v C:\MyApp\:/project -w /project electronuserland/builder`` then From inside the container, type the following commands to upgrade the Electron project's Yarn packages, globally install the electron-builder package and build the Linux redistributable package: ``cd /project`` ``yarn upgrade`` ``yarn global add electron-builder`` ``npm run linbuild`` after that the appimage version of Discord-Netflix should pop up in the directory.
+As you may notice ``npm run linbuild`` does not work unfortunately service.electron.build has been down for a year and it doesn't seem that such issue will be fixed anytime soon so we will use (docker)[https://www.docker.com/get-started] to build a redistributable Linux package on a Windows 10/11 environment. 
+
+First download the electronuserland/builder Docker image with the following console command: ``docker pull electronuserland/builder`` you can do this in CMD.
+
+From the Electron project's root folder (such as C:\MyApp), type the following command-line command to run the container and map the Electron project's root folder to the /project virtual path: ``docker run --rm -ti -v C:\MyApp\:/project -w /project electronuserland/builder`` then From inside the container, type the following commands to upgrade the Electron project's Yarn packages, globally install the electron-builder package and build the Linux redistributable package: ``cd /project`` ``yarn upgrade`` ``yarn global add electron-builder`` ``npm run linbuild``.
+
+The appimage version of Discord-Netflix should pop up in the directory, if you run into issues join the (Discord)[https://discord.gg/kbf8EjpxbU] server or open a issue.
 
 
 # Mac
