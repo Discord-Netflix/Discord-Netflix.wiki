@@ -34,4 +34,6 @@ The appimage version of Discord-Netflix should pop up in the directory, if you r
 
 
 # Mac
-Not supported yet :x:
+Building on Mac is almost the same as on Windows you need a [ECS](https://github.com/castlabs/electron-releases/wiki/EVS) certificate unlike Linux and you need to own a Mac device or use a virtual machine for Mac OS (hackintosh) being the first option the easiest it is the most expensive option if you do not have a Mac device this is why I will also include some links to various tutorials to get a virtual machine with Mac OS running this is the best video so far that explained it for me, you can check it out [here](https://www.youtube.com/watch?v=ogEPiiufrO0).
+
+The building process is very fimilair to Windows it's setup process so I will not go to much into details, you need the same dependencies to make this work like Windows and building is quite easy just run the command ``npm run macbuild`` if you run into issues or need help just join the [Discord](https://discord.gg/kbf8EjpxbU) server or open a issue.
