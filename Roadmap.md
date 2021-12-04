@@ -16,3 +16,4 @@ In this document the current work progress and upcoming features are in details 
 - Implement custom made DiscordJs RPC repo for watching status support
 - Extensive testing of avatars some seems like they are broken ✅
 - Create website for Discord-Netflix
+- Add picture in picture
