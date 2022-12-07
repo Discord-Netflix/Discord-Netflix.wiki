@@ -1,5 +1,5 @@
 ## Avatars
-These are the currently supported avatars with Rich Presence.You could encounter issues with avatars whilst using a vpn this is cause some avatars cannot be loaded when using a vpn.
+These are the currently supported avatars with Rich Presence. You can request your icon to be added.
 
 - Netflix Classic
 - Money Heist
