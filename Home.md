@@ -32,6 +32,8 @@ So far ECS is not required for the Linux version so you can skip that step unlik
 
 The appimage version of Discord-Netflix should pop up in the directory, if you run into issues join the [Discord](https://discord.gg/kbf8EjpxbU) server or open a issue.
 
+There's also an archlinux AUR package available here (maintained by 0xGingi): https://aur.archlinux.org/packages/discord-netflix-git
+
 
 # Mac
 Building on Mac is almost the same as on Windows you need a [ECS](https://github.com/castlabs/electron-releases/wiki/EVS) certificate unlike Linux and you need to own a Mac device or use a virtual machine for Mac OS (hackintosh) being the first option the easiest, it is the most expensive option (if you don't have a Mac device ofcourse) this is why I will also include a link to a tutorial to get a virtual machine with Mac OS running, this is the best video so far that explained it for me, you can check it out [here](https://www.youtube.com/watch?v=ogEPiiufrO0).
