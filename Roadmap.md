@@ -4,11 +4,11 @@ Below is a list of things I want to do for this project in a short timeframe.
 
 - Update repository to reflect all changes and show up to date information and modernization to the page.
 
-- Fix rpc buttons
+- Fix rpc buttons :white_check_mark: 
 
 - Fix elapsed time on RPC :white_check_mark: 
 
-- Create a website
+- Create a website :white_check_mark: 
 
 - Make improved auto update system
 
