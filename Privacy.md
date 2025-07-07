@@ -1,1 +1,1 @@
-Currently Discord-Netflix spoofs your useragent, in the future we also want to implement a traffic blocker for Netflix it's data collection and more.
+Discord-Netflix is a free to use service and does not collect any data, however Netflix and chrome do, therefor Discord-Netflix does it's best to hide your identity and hide your data to it's best potential.
