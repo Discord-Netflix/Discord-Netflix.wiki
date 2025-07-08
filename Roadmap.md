@@ -4,11 +4,11 @@ This document outlines the current development status and planned features for *
 
 ## ✅ Completed Tasks
 - Repository updated to reflect all recent changes, ensuring accurate and modern documentation  
-- Fixed RPC buttons ✔️  
-- Fixed elapsed time display in Rich Presence ✔️  
-- Created official website ✔️  
-- Cleaned up codebase and removed clutter ✔️  
-- Fixed profile icons in Rich Presence ✔️  
+- Fixed RPC buttons 
+- Fixed elapsed time display in Rich Presence   
+- Created official website   
+- Cleaned up codebase and removed clutter   
+- Fixed profile icons in Rich Presence   
 
 ## 🚧 In Progress & Upcoming
 - Develop an improved auto-update system  
