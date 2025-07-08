@@ -1,29 +1,23 @@
-In this document the current work progress and upcoming features are in details described and listed.
+# Project Progress & Upcoming Features
 
-Below is a list of things I want to do for this project in a short timeframe.
+This document outlines the current development status and planned features for **Discord-Netflix** over the near term.
 
-- Update repository to reflect all changes and show up to date information and modernization to the page.
+## ✅ Completed Tasks
+- Repository updated to reflect all recent changes, ensuring accurate and modern documentation  
+- Fixed RPC buttons ✔️  
+- Fixed elapsed time display in Rich Presence ✔️  
+- Created official website ✔️  
+- Cleaned up codebase and removed clutter ✔️  
+- Fixed profile icons in Rich Presence ✔️  
 
-- Fix rpc buttons :white_check_mark: 
+## 🚧 In Progress & Upcoming
+- Develop an improved auto-update system  
+- Test on macOS and build a native executable for the latest Discord-Netflix version  
+- Modernize and expand the official Discord server  
+- Develop a Discord bot for enhanced user experience  
+- Add customizable options for Rich Presence personalization  
+- Implement 4K streaming support  
 
-- Fix elapsed time on RPC :white_check_mark: 
+---
 
-- Create a website :white_check_mark: 
-
-- Make improved auto update system
-
-- Clean up code and remove clutter :white_check_mark: 
-
-- Test on mac os and make a executable for mac os on latest version of Discord-Netflix
-
-- Modernize Discord server
-
-- Make Discord bot
-
-- Make option to personalize rich presence
-
-- Add 4k support
-
-- Fix profile icons on rpc :white_check_mark: 
-
-Updated as of 07/07/2025
+*Last updated: 07/07/2025*
