@@ -1,17 +1,20 @@
 ## Avatars
-These are the currently supported avatars with Rich Presence. You can request your icon to be added in the Discord server since this needs to be done manually.
 
-- Netflix Classic
-- Money Heist
-- The witcher
-- Bright
-- Disenchantment
-- Shera
-- Marvel Defenders
-- Stranger things
-- Outer banks
-- Lupin
-- Shadow and bone
-- Squid Game
-- Arcane
-- Orange is the new black
+The following avatars are currently supported with Rich Presence.  
+
+If you would like to request an additional icon, please join our [Discord server](https://discord.gg/kbf8EjpxbU) and submit your request there, as icon additions are done manually.
+
+- Netflix Classic  
+- Money Heist  
+- The Witcher  
+- Bright  
+- Disenchantment  
+- She-Ra  
+- Marvel Defenders  
+- Stranger Things  
+- Outer Banks  
+- Lupin  
+- Shadow and Bone  
+- Squid Game  
+- Arcane  
+- Orange Is the New Black  
