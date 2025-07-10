@@ -9,10 +9,10 @@ This document outlines the current development status and planned features for *
 - Created official website   
 - Cleaned up codebase and removed clutter   
 - Fixed profile icons in Rich Presence   
+- Test on macOS and build a native executable for the latest Discord-Netflix version  
 
 ## 🚧 In Progress & Upcoming
 - Develop an improved auto-update system  
-- Test on macOS and build a native executable for the latest Discord-Netflix version  
 - Modernize and expand the official Discord server  
 - Develop a Discord bot for enhanced user experience  
 - Add customizable options for Rich Presence personalization  
