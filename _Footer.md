@@ -1,1 +1,1 @@
-Discord-Netflix does not save any analytics and all the code is open-source including our serverside code.
+Discord-Netflix does not save any analytics and all the code is open-source.
