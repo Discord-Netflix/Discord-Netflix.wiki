@@ -15,9 +15,8 @@ This document outlines the current development status and planned features for *
 - Develop an improved auto-update system  
 - Modernize and expand the official Discord server  
 - Develop a Discord bot for enhanced user experience  
-- Add customizable options for Rich Presence personalization  
-- Implement 4K streaming support  
+- Add customizable options for Rich Presence personalization    
 
 ---
 
-*Last updated: 07/07/2025*
+*Last updated: 06/01/2026*
